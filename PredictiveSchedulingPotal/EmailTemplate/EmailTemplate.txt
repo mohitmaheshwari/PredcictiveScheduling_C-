@@ -1,0 +1,131 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Dining Room Sales Report</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #eaeaea;
+            font-family: 'Arial', sans-serif;
+            color: #333;
+        }
+        .container {
+            max-width: 700px;
+            margin: 20px auto;
+            background-color: #ffffff;
+            border: 1px solid #dddddd;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        .header {
+            background-color: #004d99;
+            color: #ffffff;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 5px solid #003366;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+        .content {
+            padding: 30px;
+        }
+        .content h2 {
+            font-size: 22px;
+            color: #004d99;
+            border-bottom: 2px solid #004d99;
+            padding-bottom: 10px;
+            margin-top: 20px;
+        }
+        .content p {
+            margin: 10px 0;
+            line-height: 1.6;
+        }
+        .content .highlight {
+            background-color: #f9f9f9;
+            padding: 15px;
+            border-left: 6px solid #004d99;
+            margin-bottom: 20px;
+        }
+        .footer {
+            background-color: #f0f0f0;
+            color: #666666;
+            text-align: center;
+            padding: 15px;
+            font-size: 14px;
+            border-top: 5px solid #004d99;
+        }
+        .footer p {
+            margin: 5px 0;
+        }
+        .footer a {
+            color: #004d99;
+            text-decoration: none;
+        }
+        .footer a:hover {
+            text-decoration: underline;
+        }
+        .mr-dafoe-regular {
+            font-family: "Mr Dafoe", cursive;
+            font-weight: 400;
+            font-style: normal;
+            font-size: 30px;
+        }
+          .image-section {
+            text-align: center;
+            margin-top: 20px;
+        }
+        .image-section img {
+            max-width: 100%;
+            height: auto;
+        }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Mr+Dafoe&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Daily Dining Room Sales Report</h1>
+        </div>
+        <div class="content">
+            <p>Hello Team @TeamName,</p>
+            
+            
+            <div class="highlight">
+                 <p>
+                    <strong>All restaurants must open their dining rooms daily to serve our valued customers. This is essential for maintaining customer satisfaction and driving sales. I've attached yesterday's sales reports. </strong>
+                </p>
+            </div>
+
+<div id = 'table' style="width: 100%; overflow-x: auto; margin-bottom: 20px;">
+<h3>Dining Room Sales Report</h3>
+@FirstTable</div>
+            <!-- Parameterized image section -->
+            <div class="image-section">
+                <div  style="width: 100%; overflow-x: auto; margin-bottom: 20px;">@SecondTable</div>
+            </div>
+
+            <p>Best regards,<br>
+                <span class="mr-dafoe-regular">@SenderName</span>
+                <br>@senderDesignation<br>
+               	@groupName <br>
+                @contactNumber <br>
+                <a href="mailto:@SenderEmail">@senderEmail</a><br>
+                
+            </p>
+        </div>
+        <div class="footer">
+            <p>&copy; 2024 Delight Restaurant Group. All rights reserved.<br>
+                
+            </p>
+        </div>
+    </div>
+</body>
+</html>
